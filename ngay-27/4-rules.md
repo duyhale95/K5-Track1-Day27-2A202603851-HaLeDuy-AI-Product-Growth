@@ -1,49 +1,46 @@
 # Trạm 4 · Luật xử lý
 
-Cách làm: [docs/06](../docs/06-tram-4-luat.md). Khuôn: **NẾU** chỉ số vượt mức · **TRONG / TRÊN** bao lâu hoặc bao nhiêu khách · **VÀ** mẫu đủ lớn (khi số dễ nhiễu) · **THÌ** hành động bắt đầu bằng động từ · **KHÔNG THÌ** điều bị cấm.
+Nếu nhiều luật cùng chạm ngưỡng, ưu tiên chạy theo thứ tự từ 1 đến 5: khóa vòi mua user kém chất lượng trước để chặn tiền chảy máu, sau đó mới xử lý chi phí AI trên tệp đang có.
 
-- Chọn 5 chỉ số quan trọng nhất, ưu tiên chỉ số báo sớm; mỗi chỉ số một luật. Ghi `id` ở tiêu đề luật.
-- Ngưỡng trong NẾU lấy từ `3-thresholds.md`.
-- Luật ngừng (vế THÌ bảo bạn dừng một việc đang làm): thêm `⏹` cuối tiêu đề. **Ít nhất 2 luật ⏹.**
-- Vế THÌ không dùng: xem xét, cân nhắc, đánh giá lại, theo dõi thêm.
-- Vế KHÔNG THÌ: phản xạ đầu tiên của bạn khi đèn này đỏ, viết thành điều cấm.
-- Dòng `VÀ` tuỳ chọn: không cần thì xoá dòng đó.
+## Luật 1 · L1 ⏹
 
-## Luật 1 · <!-- TODO: id chỉ số, thêm ⏹ nếu là luật ngừng -->
-- NẾU: <!-- TODO: id, phép so sánh, ngưỡng bằng số -->
-- TRONG: <!-- TODO: bao lâu (2 tuần, 2 đợt liên tiếp …) hoặc trên bao nhiêu khách -->
-- VÀ: <!-- tuỳ chọn: mẫu đủ lớn, ví dụ "mỗi đợt ≥ … người" -->
-- THÌ: <!-- TODO: động từ + việc cụ thể làm được sáng thứ Hai tới -->
-- KHÔNG THÌ: <!-- TODO: điều bị cấm -->
+- NẾU: L1 < 25%
+- TRONG: 1 đợt thu hút bằng quảng cáo đã đủ W4
+- THÌ: Dừng mua thêm người dùng từ chiến dịch của đợt đỏ và giao PM Growth rà lại nguồn quảng cáo, tỷ lệ D1 và W4 để tìm chỗ rơi.
+- KHÔNG THÌ: Không tăng ngân sách quảng cáo hoặc mở rộng tệp nhắm mục tiêu khi W4 của đợt quảng cáo còn dưới 25%.
 
-## Luật 2 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 2 · O1 ⏹
 
-## Luật 3 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+- NẾU: O1 > 39.000đ/tháng
+- TRONG: 1 kỳ tháng đã chốt số liệu
+- VÀ: Có hóa đơn AI hoặc số tài khoản cuối tháng của cả hai gói để tính chi phí quy đổi.
+- THÌ: Dừng mọi đề xuất nới hạn mức gói miễn phí, rà log cắt các lượt gọi AI bị lặp và lên phương án siết giới hạn 3 cuộc họp/tháng.
+- KHÔNG THÌ: Không chi thêm quảng cáo kéo user miễn phí hoặc tăng hạn mức gói free để làm đẹp số kích hoạt.
 
-## Luật 4 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+## Luật 3 · L2
 
-## Luật 5 · <!-- TODO -->
-- NẾU: <!-- TODO -->
-- TRONG: <!-- TODO -->
-- VÀ: <!-- tuỳ chọn -->
-- THÌ: <!-- TODO -->
-- KHÔNG THÌ: <!-- TODO -->
+- NẾU: L2 < 30%
+- TRONG: 2 cohort tuần liên tiếp đã đủ 24 giờ
+- VÀ: Mỗi cohort có ít nhất 100 tài khoản mới.
+- THÌ: Sửa luồng onboarding bằng cách nhắc cấp quyền micro đúng lúc người dùng bấm bắt đầu họp và chạy A/B test với nhóm đối chứng.
+- KHÔNG THÌ: Không tính lượt mở app hay xem biên bản mẫu vào tỷ lệ kích hoạt để làm xanh chỉ số.
+
+## Luật 4 · O2 ⏹
+
+- NẾU: O2 > 95.000đ/tháng
+- TRONG: 1 kỳ tháng đã chốt
+- VÀ: Có log chi phí theo từng tài khoản trả phí để xếp hạng đủ nhóm top 10%.
+- THÌ: Dừng cơ chế tự động chạy lại các biên bản đã xong cho nhóm dùng nặng, chỉ xử lý lại khi người dùng bấm yêu cầu thủ công.
+- KHÔNG THÌ: Không hạ chất lượng model biên bản đầu tiên của toàn bộ người dùng để bù tiền cho nhóm 10% dùng nặng.
+
+## Luật 5 · O3
+
+- NẾU: O3 < 4%
+- TRONG: 2 cohort tuần liên tiếp đã đủ 30 ngày
+- VÀ: Mỗi cohort có ít nhất 100 tài khoản dùng thử lần đầu.
+- THÌ: Dời màn hình mời nâng cấp sang ngay sau khi người dùng nhận biên bản họp thật đầu tiên và chạy A/B test với nhóm đối chứng.
+- KHÔNG THÌ: Không giảm giá đại trà hay đốt thêm tiền mua lượt dùng thử khi chưa biết khách rụng ở bước nào.
 
 ## Guardrail
 
-- <!-- TODO: chỉ số nào không được xấu đi khi bạn đẩy chỉ số nào, ở mức nào. Ví dụ dạng: "Khi đẩy [chỉ số chính] lên, [chỉ số khác] không được vượt [mức]; vượt thì thay đổi đó không tính là thắng." -->
+- Khi tối ưu L2 hoặc L1, bắt buộc giữ O1 ≤ 29.000đ/tháng. Trong lúc O1 còn vượt mức này, chỉ thử nghiệm cải tiến trên nhóm người dùng hiện có, không mở rộng quy mô kéo user mới.

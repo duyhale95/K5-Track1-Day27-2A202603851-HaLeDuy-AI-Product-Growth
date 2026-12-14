@@ -96,10 +96,12 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Keeply" / "B · Harbor Docs" / "C · Tổng đài AI đặt vé" / "D · tên sản phẩm của bạn" -->
+- Họ và tên: Hà Lê Duy
+- Mã học viên: 2A202603851
+- Lớp: K5 - Track 1
+- Bài đã chọn: A · Keeply
+
+Cập nhật bài và kiểm tra benchmark ngày 14/12/2026.
 
 | Trạm | Ở đâu |
 |---|---|
@@ -114,6 +116,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Tỷ lệ giữ chân tuần 4 (W4) · đợt 3 sau chiến dịch quảng cáo hiện 20% · ĐỎ.
+- Luật chạy đầu tiên: Luật 1 ⏹ chạy trước vì L1 của đợt 3 sau chiến dịch quảng cáo đã đủ W4 và chỉ đạt 20%, thấp hơn ngưỡng đỏ 25%.
+- Tôi sẽ KHÔNG: Không tăng ngân sách quảng cáo hoặc mở rộng tệp nhắm mục tiêu khi W4 của đợt quảng cáo còn dưới 25%.
